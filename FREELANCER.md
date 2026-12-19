@@ -12,37 +12,37 @@ https://github.com/user-attachments/assets/0a627f15-a80b-4160-a5ef-4f9aabcdb250
 
 
 
-# [My Private Social Media Site](https://designediting.my.canva.site/socialmedia)
+[**My Private Social Media Site**](https://designediting.my.canva.site/socialmedia)
 
-# [`Freelancer3164/Welcome-Greeting`](https://designediting.my.canva.site/designmusic)  To Open this Link contact mobile #09276298248
+[`**Freelancer3164/Welcome-Greeting**`](https://designediting.my.canva.site/designmusic)  To Open this Link contact mobile #09276298248
 ---
-## [`General Conference`](https://designediting.my.canva.site/bago) To Open This Link Contact mobile #09276298248
+ [`General Conference`](https://designediting.my.canva.site/bago) To Open This Link Contact mobile #09276298248
 ---
-### [`OPM`](https://designediting.my.canva.site/railway-trip) StopOver|Wish 107.5 To Open This Link contact mobile #09276298248
+ [`**OPM**`](https://designediting.my.canva.site/railway-trip) StopOver|Wish 107.5 To Open This Link contact mobile #09276298248
 ---
-### [`Music@FreelancerGitHub`](https://designediting.my.canva.site/facebook-posts)  Subscribed @`www.youtube.com/@TrueLove-k5`
+[`**Music@FreelancerGitHub**`](https://designediting.my.canva.site/facebook-posts)  Subscribed @`www.youtube.com/@TrueLove-k5`
 ---
 ********`Links`********[`Wish107.5FM`]()
 
 ---
- ### [**`🔒William 947`**]() |[` YouTube_________🔍Search `]()| `email:man********v@gmail.com`
+ [**`🔒William 947`**]() |[` YouTube_________🔍Search `]()| `email:man********v@gmail.com`
 ---
 
-### [**`🔒MUSIC`**](https://designediting.my.canva.site/designmusic) |`Page may not be available`
+ [**`🔒MUSIC`**](https://designediting.my.canva.site/designmusic) |`Page may not be available`
 ---
 
-### [**`🔒BILLPAYMENTS`**](https://designediting.my.canva.site/billpayments)
+[**`🔒BILLPAYMENTS`**](https://designediting.my.canva.site/billpayments)
 ---
 
 
 
-### [**`🔒RAILWAY TRIP`**](https://designediting.my.canva.site/railway-trip)
+[**`🔒RAILWAY TRIP`**](https://designediting.my.canva.site/railway-trip)
 
 ---<img width="2448" height="2448" alt="inbound3081861579579808078" src="https://github.com/user-attachments/assets/a2cdd742-d7df-43b9-aa53-bbfcccd11a50" />
 
 ---
 
-## [**`Music`**](https://designediting.my.canva.site/myfavorite)Air Supply
+[**`Music`**](https://designediting.my.canva.site/myfavorite)Air Supply
 
 ---
 
