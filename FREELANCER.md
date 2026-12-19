@@ -1,8 +1,8 @@
-[**Freelancer3164** | `Search` **Google**](https://www.google.com)
+1. [**Freelancer3164** | `Search` **Google**](https://www.google.com)
 
-### [Freelancer3164 | `Ano ang Generics`](https://en.wikipedia.org/wiki/Generic_drug#cite_note-3)
+2. [**Freelancer3164** | `Ano ang `**Generics**`](https://en.wikipedia.org/wiki/Generic_drug#cite_note-3)
 
-### [Freelancer3164 | `Tungkol sa Story ng Musika`](https://en.wikipedia.org/wiki/Musical_theatre)
+3. [**Freelancer3164** | `Tungkol sa Story ng `**Musika**`](https://en.wikipedia.org/wiki/Musical_theatre)
 
 ---
 
