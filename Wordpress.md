@@ -1,4 +1,3 @@
----
 
 [**`My Private Social Media Site`**](https://designediting.my.canva.site/socialmedia)
 
@@ -7,8 +6,8 @@
 
   [**LDS.org**](https://designediting.my.canva.site/bago)**
 
-####
-## `Links` ********`My Personal Playlists`********
+
+`Links` ********`My Personal Playlists`********
 
 #
 ---
