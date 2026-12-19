@@ -4,10 +4,11 @@
 
 3. [**Freelancer3164** | `Tungkol sa Story ng `**Musika**`](https://en.wikipedia.org/wiki/Musical_theatre)
 
----
 4. [**Freelancer3164** | Welcome-Greeting](https://designediting.my.canva.site)
 
 [**General Conference**](https://designediting.my.canva.site/bago)
+
+---
 https://github.com/user-attachments/assets/0a627f15-a80b-4160-a5ef-4f9aabcdb250
 
 
@@ -17,20 +18,36 @@ https://github.com/user-attachments/assets/0a627f15-a80b-4160-a5ef-4f9aabcdb250
 ---
 
 ---
- [`**OPM**`](https://designediting.my.canva.site/railway-trip) StopOver|Wish 107.5 To Open This Link contact mobile #09276298248
+
+ [**`OPM`**](https://designediting.my.canva.site/railway-trip) 
+ 
+ StopOver|Wish 107.5 To Open This Link contact mobile #09276298248
+
 ---
-[`**Music@FreelancerGitHub**`](https://designediting.my.canva.site/facebook-posts)  Subscribed @`www.youtube.com/@TrueLove-k5`
+
+
+[**`Music@FreelancerGitHub**](https://designediting.my.canva.site/facebook-posts) 
+
+Subscribed @`www.youtube.com/@TrueLove-k5`
+
 ---
+
 ********`Links`********[`Wish107.5FM`]()
 
 ---
- [**`🔒William 947`**]() |[` YouTube_________🔍Search `]()| `email:man********v@gmail.com`
+
+ [**🔒William 947**]() |[` YouTube_________🔍Search `]()| 
+ `email:man********v@gmail.com`
+
 ---
 
  [**`🔒MUSIC`**](https://designediting.my.canva.site/designmusic) |`Page may not be available`
+
 ---
 
+
 [**`🔒BILLPAYMENTS`**](https://designediting.my.canva.site/billpayments)
+
 ---
 
 
