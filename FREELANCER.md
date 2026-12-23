@@ -10,7 +10,9 @@
 
 6. [**Freelancer3164** | **Local New**](https://www.gmanetwork.com/news/)
 
-7. [**General Conference**](https://designediting.my.canva.site/bago)
+7. [**Freelancer3164**] |**TvPatrol**](Source: ABS-CBN https://share.google/HeQYkY80QrN7TtYwY
+
+8. [**General Conference**](https://designediting.my.canva.site/bago)
 
 ---
 https://github.com/user-attachments/assets/0a627f15-a80b-4160-a5ef-4f9aabcdb250
