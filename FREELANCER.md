@@ -6,10 +6,9 @@
 
 4. [**Freelancer3164** | Welcome-Greeting](https://designediting.my.canva.site)
 
-5. [**Freelancer3164** | **`NEWS`**](https://www.abs-cbn.com/)
+5. [**Freelancer3164** | **`NEWS`**](https://international news.com
 
-6. 
-[**General Conference**](https://designediting.my.canva.site/bago)
+6. [**General Conference**](https://designediting.my.canva.site/bago)
 
 ---
 https://github.com/user-attachments/assets/0a627f15-a80b-4160-a5ef-4f9aabcdb250
