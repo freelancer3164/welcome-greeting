@@ -10,7 +10,7 @@
 
 6. [**Freelancer3164** | **Local New**](https://www.gmanetwork.com/news/)
 
-7. [**Freelancer3164** |**TvPatrol** Source: `ABS-CBN` ](https://share.google/HeQYkY80QrN7TtYwY)
+7. [**Freelancer3164** |**TvPatrol** Source: `ABS-CBN` ](https://share.google/)
 
 8. [**General Conference**](https://designediting.my.canva.site/bago)
 
