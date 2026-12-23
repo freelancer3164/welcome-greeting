@@ -6,7 +6,7 @@
 
 4. [**Freelancer3164** | Welcome-Greeting](https://designediting.my.canva.site)
 
-5. [**Freelancer3164** | **`NEWS`**](https://international news.com
+5. [**Freelancer3164** | **`NEWS`**](https://www.foxnews.com/)
 
 6. [**General Conference**](https://designediting.my.canva.site/bago)
 
