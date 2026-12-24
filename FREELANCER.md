@@ -19,7 +19,7 @@
 11. [**General Conference**](https://designediting.my.canva.site/bago)
 
 ---
-[Birthday Greetinng](https://github.com/user-attachments/assets/0a627f15-a80b-4160-a5ef-4f9aabcdb250)
+[**Birthday Greeting**](https://github.com/user-attachments/assets/0a627f15-a80b-4160-a5ef-4f9aabcdb250)
 
 
 [**My Private Social Media Site**](https://designediting.my.canva.site/socialmedia)
