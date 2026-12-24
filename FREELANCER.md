@@ -47,7 +47,8 @@ Subscribed @`www.youtube.com/@TrueLove-k5`
 ---
 
  [**🔒William 947**]() |[` YouTube_________🔍Search `]()| 
- `email:man********v@gmail.com`
+
+ [**email**@gmail.com](man********v@gmail.com)
 
 ---
 
