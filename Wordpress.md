@@ -3,7 +3,7 @@
 
 1.0 [**Freelancer3164** | **CNN **](https://cnn.com/)
 
-2.0 [**Freelancer3164** | **Local News**](https://gmanews.com/)
+2.0 [**Freelancer3164** | **Local News**](https://www.gmanetwork.com/news/)
 
 ---
 [**`FREELANCER3164/WELCOME-GREETING`**](https://designediting.my.canva.site/designmusic)
