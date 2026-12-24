@@ -26,7 +26,9 @@
 [**`IMAGES`**](https://designediting.my.canva.site/designmusic)
 
 ---
-<img width="2448" height="2448" alt="inbound7200721411083650083" src="https://github.com/user-attachments/assets/7fb93722-657d-42b3-b666-6d18257c2127" />   **`IMAGES`**
+["inbound7200721411083650083" src=](https://github.com/user-attachments/assets/7fb93722-657d-42b3-b666-6d18257c2127)" />  
+
+**`IMAGES`**
 ---
 
 `**Playlist**` [********`Air Supply`********]()
