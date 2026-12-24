@@ -185,9 +185,9 @@ Subscribed @`www.youtube.com/@TrueLove-k5`
 🔍
 
 #####
-<img width="2448" height="2448" "1000013842" src="https://github.com/user-attachments/assets/b6e39d2b-5451-4628-93d3-efe0c51f48eb" />
+<img width="2448" height="2448" "[1000013842" src=](https://github.com/user-attachments/assets/b6e39d2b-5451-4628-93d3-efe0c51f48eb)" />
 #####
-<img width="2448" "¶1000013841" src="[https://github.com/user-attachments/assets/8c9fce86-f6b7-4fc7-8464-121094f35f73" />
+<img width="2448" "[1000013841" src=](https://github.com/user-attachments/assets/8c9fce86-f6b7-4fc7-8464-121094f35f73)" />
 
 
 
