@@ -1,6 +1,8 @@
 
 [**`My Private Social Media Site`**](https://designediting.my.canva.site/socialmedia)
 
+1.0 [**Freelancer3164** | **CNN **](https://cnn.com/)
+
 ---
 [**`FREELANCER3164/WELCOME-GREETING`**](https://designediting.my.canva.site/designmusic)
 
