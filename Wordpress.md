@@ -13,7 +13,7 @@
  
 ## `Church Link`     
      contact `#09276298248`
-  [**LDS.org**](https://designediting.my.canva.site/bago)**
+  [**LDS.org**](https://designediting.my.canva.site/bago)
 
 
 `Links` ********`My Personal Playlists`********
