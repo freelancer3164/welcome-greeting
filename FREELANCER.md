@@ -16,7 +16,9 @@
 
 10. [**Freelancer3164** |**BBC**](https://www.bbc.com/)
 
-11. [**General Conference**](https://designediting.my.canva.site/bago)
+11. [**Freelancer3164** |**Deseret**](https://www.deseret.com/)
+
+12. [**General Conference**](https://designediting.my.canva.site/bago)
 
          |             To open contact mobile #09276298248
 
