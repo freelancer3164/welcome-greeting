@@ -40,6 +40,8 @@
  [**`GabeandreaSite`**](https://gabeandrea.wordpress.com/github-com/github-com-willget-welcome-greeting/)
 
 ---
+[**Shop Online**](https://shopee.ph/buyer/)
+
 ---
 `Websites` [`🔍_____(Search)`](https://designediting.my.canva.site/designmusic)
 
