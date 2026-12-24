@@ -115,7 +115,7 @@ Subscribed @`www.youtube.com/@TrueLove-k5`
 
 
 #####
-[<img width="2448" height="2448" "[1000013832" src=]"https://github.com/user-attachments/assets/c7c84e7e-0094-411e-9cee-fde40284566d)" />
+[<img width="2448" height="2448" "[1000013832" src=](https://github.com/user-attachments/assets/c7c84e7e-0094-411e-9cee-fde40284566d)" />
 
 
 #####
