@@ -12,7 +12,7 @@
 
 7. [**Freelancer3164** |**TvPatrol** Source: `ABS-CBN` ](https://share.google/)
 
-8. [**Freelancer3164** |**CNN**](https://www.cnnnews.com)/
+8. [**Freelancer3164** |**CNN**](https://edition.cnn.com/)
 
 10. 
 
