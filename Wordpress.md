@@ -1,6 +1,7 @@
 
 [**`My Private Social Media Site`**](https://designediting.my.canva.site/socialmedia)
 
+# `   NEWS   `
 1.0 [**Freelancer3164** | **CNN **](https://cnn.com/)
 
 2.0 [**Freelancer3164** | **Local News**](https://www.gmanetwork.com/news/)
