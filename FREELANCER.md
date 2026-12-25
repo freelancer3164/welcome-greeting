@@ -8,19 +8,21 @@
 
 1. [**Freelancer3164** | `Search` **Google**](https://www.google.com)
 
-2. [**Freelancer3164** | `Ano ang `**Generics**`](https://en.wikipedia.org/wiki/Generic_drug#cite_note-3)
+2. [**Freelancer3164** | "Table of **Chemical Elements**"](https://en.wikipedia.org/wiki/Periodic_table)
 
-3. [**Freelancer3164** | `Tungkol sa Story ng `**Musika**`](https://en.wikipedia.org/wiki/Musical_theatre)
+3. [**Freelancer3164** | `Ano ang `**Generics**`](https://en.wikipedia.org/wiki/Generic_drug#cite_note-3)
 
-4. [**Freelancer3164** | Welcome-Greeting](https://designediting.my.canva.site)
+4. [**Freelancer3164** | `Tungkol sa Story ng `**Musika**`](https://en.wikipedia.org/wiki/Musical_theatre)
 
-5. [**Freelancer3164** | **`NEWS`**](https://www.foxnews.com/)
+5. [**Freelancer3164** | Welcome-Greeting](https://designediting.my.canva.site)
 
-6. [**Freelancer3164** | **Local New**](https://www.gmanetwork.com/news/)
+6. [**Freelancer3164** | **`NEWS`**](https://www.foxnews.com/)
 
-7. [**Freelancer3164** |**TvPatrol** Source: `ABS-CBN` ](https://share.google/)
+7. [**Freelancer3164** | **Local New**](https://www.gmanetwork.com/news/)
 
-8. [**Freelancer3164** |**CNN**](https://edition.cnn.com/)
+8. [**Freelancer3164** |**TvPatrol** Source: `ABS-CBN` ](https://share.google/)
+
+9. [**Freelancer3164** |**CNN**](https://edition.cnn.com/)
 
 10. [**Freelancer3164** |**BBC**](https://www.bbc.com/)
 
