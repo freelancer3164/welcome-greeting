@@ -4,7 +4,7 @@
 ["*1000015596*" src=](https://github.com/user-attachments/assets/55e60cff-8469-44f9-8db7-c06e86b81dbe)" />[`**RIZAL MONUMENT**` Lucban,Quezon"*1000015610*" src=](https://github.com/user-attachments/assets/c0f55ba1-f336-41cc-99a6-f79d7eb015c7)" />
 
 ---
-1.0 `View from Bypass Road` [*1000013574* src=](https://github.com/user-attachments/assets/0a224f57-5be3-4c57-8d96-66990422ade8)" />
+1.0 [`View from Bypass Road` *1000013574* src=](https://github.com/user-attachments/assets/0a224f57-5be3-4c57-8d96-66990422ade8)" />
 2.0 [*1000013837* src=](https://github.com/user-attachments/assets/546e12f5-dc59-452d-8915-3194f0b55fa8)" />  
 3.0 [*1000013839* src=](https://github.com/user-attachments/assets/6d78f88d-0e0a-44a6-83a8-282cd6654051)" />
 4.0 [*1000013835* src=](https://github.com/user-attachments/assets/20de840b-554a-499c-a353-8215b027e4ff)" />
