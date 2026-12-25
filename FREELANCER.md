@@ -103,15 +103,15 @@
 about photos👇:`
 
 
-[<img width="2448" height="2448" [*1000013574* src=](https://github.com/user-attachments/assets/0a224f57-5be3-4c57-8d96-66990422ade8)" />
+ [*1000013574* src=](https://github.com/user-attachments/assets/0a224f57-5be3-4c57-8d96-66990422ade8)" />
 
 
  #####
- [<img width="2448" height="2448" [*1000013837* src=](https://github.com/user-attachments/assets/546e12f5-dc59-452d-8915-3194f0b55fa8)" />  
+  [*1000013837* src=](https://github.com/user-attachments/assets/546e12f5-dc59-452d-8915-3194f0b55fa8)" />  
 
 
 #####
-[<img width="2448" height="2448" [*1000013839* src=](https://github.com/user-attachments/assets/6d78f88d-0e0a-44a6-83a8-282cd6654051)" />
+ [*1000013839* src=](https://github.com/user-attachments/assets/6d78f88d-0e0a-44a6-83a8-282cd6654051)" />
 
 
 #####
