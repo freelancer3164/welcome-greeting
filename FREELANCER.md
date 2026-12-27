@@ -37,9 +37,7 @@
 31.0 [***Municipal Bldg.2026**](https://github.com/user-attachments/assets/1f47f1ec-8731-4ab9-9847-e6a16a2c3620)" />
 
 
-[**My Collections**VID20261127211625 Lights- `Tayabas Provincial Capitol`- Lucena City](https://drive.google.com/file/d/1pE2b773voiSMULQH_0qN13hSBmJJ9mZR/view?usp=drivesdk)>
-[VID_20261031_155502.mp4](https://drive.google.com/file/d/1aB0xu2xGBpBn0zsClgjEMGWZny1kfUQq/view?usp=drivesdk)>
-[VID20261220184738.mp4 `*St. Ferdinand Cathedral* - Lucena City](https://drive.google.com/file/d/1pfnntlZTXkp2e4AcwqUQd_s0Eb1DZYX2/view?usp=drivesdk)> [VID_20261127_232331.mp4`*Diversion Road*`](https://drive.google.com/file/d/18W6yTubLMXkpXNk2K5Q5n1ldaDL8jBQk/view?usp=drivesdk)
+[**My Collections**VID20261127211625 Lights- `Tayabas Capitol`- Lucena City](https://drive.google.com/file/d/1pE2b773voiSMULQH_0qN13hSBmJJ9mZR/view?usp=drivesdk)> [VID_20261031_155502.mp4](https://drive.google.com/file/d/1aB0xu2xGBpBn0zsClgjEMGWZny1kfUQq/view?usp=drivesdk)>[VID20261220184738.mp4 `*St. Ferdinand Cathedral*` - Lucena City](https://drive.google.com/file/d/1pfnntlZTXkp2e4AcwqUQd_s0Eb1DZYX2/view?usp=drivesdk)> [VID_20261127_232331.mp4`*Diversion Road*`](https://drive.google.com/file/d/18W6yTubLMXkpXNk2K5Q5n1ldaDL8jBQk/view?usp=drivesdk)
 
 
 
