@@ -1,6 +1,10 @@
 
 [**`My Private Social Media Site`**](https://designediting.my.canva.site/socialmedia)
 
+Personal Collection
+
+https://drive.google.com/file/d/1IpT52l4GTOxytoOuGwMQw5HhXYmT0J7_/view?usp=drivesdk
+
 # `NEWS **** online ****`
 1.0 [**Freelancer3164** | **CNN **](https://cnn.com/)
 
