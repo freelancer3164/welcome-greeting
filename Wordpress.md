@@ -1,10 +1,8 @@
 
 [**`My Private Social Media Site`**](https://designediting.my.canva.site/socialmedia)
 
-Personal Collection
-
-[**`Tayabas Capitol`**-- Scene from Lucena City ](https://drive.google.com/file/d/1xd6V03Zh_SOm1BcEH7gDuH95QQvnrEGL/view?usp=drivesdk)
-[**`Family Photo`**-- Holiday Seasons Gathering](https://drive.google.com/file/d/1IpT52l4GTOxytoOuGwMQw5HhXYmT0J7_/view?usp=drivesdk)
+**Personal Collection** [**`1.0 Tayabas Capitol`**-- Scene from Lucena City ](https://drive.google.com/file/d/1xd6V03Zh_SOm1BcEH7gDuH95QQvnrEGL/view?usp=drivesdk)> 
+[**`2.0 Family Photo`**-- Holiday Seasons Gathering](https://drive.google.com/file/d/1IpT52l4GTOxytoOuGwMQw5HhXYmT0J7_/view?usp=drivesdk)
 
 # `NEWS **** online ****`
 1.0 [**Freelancer3164** | **CNN **](https://cnn.com/)
