@@ -38,6 +38,12 @@
 
 
 
+
+[**View from Diversion Road**- `Lucena City`](https://github.com/user-attachments/assets/f4f917ea-d4e1-4697-b336-6e7082077f72)
+
+
+
+
 Uploading 1000015614.mp4…
 
 
