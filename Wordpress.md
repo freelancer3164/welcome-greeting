@@ -7,7 +7,7 @@
 ###
 >**Images & Videos**>>>
 [**`1.0 Tayabas Capitol`**-- Scene from Lucena City ](https://drive.google.com/file/d/1xd6V03Zh_SOm1BcEH7gDuH95QQvnrEGL/view?usp=drivesdk)>>>
- |[**`2.0 Family Photo`**-- Holiday Seasons Gathering](https://drive.google.com/file/d/1IpT52l4GTOxytoOuGwMQw5HhXYmT0J7_/view?usp=drivesdk)>>> [**`3.0Perez Park Lights -- Lucena City`**](https://drive.google.com/file/d/1xd6V03Zh_SOm1BcEH7gDuH95QQvnrEGL/view?usp=drivesdk)>>> [**`4.0 In Lucena`**         ](https://drive.google.com/file/d/1ZoXYDZEvcIoxmUjMO54jHevGDVQyfcUd/view?usp=drivesdk)>>> [**`5.0 Nights at the Perez Park Lucena City`**   ](https://drive.google.com/file/d/1BbeUyAXam8GD8is-7Sb5b2fkwDgURI0N/view?usp=drivesdk)
+ |[**`2.0 Family Photo`**-- Holiday Seasons Gathering](https://drive.google.com/file/d/1IpT52l4GTOxytoOuGwMQw5HhXYmT0J7_/view?usp=drivesdk)>>> [**`3.0Perez Park Lights -- Lucena City`**](https://drive.google.com/file/d/1xd6V03Zh_SOm1BcEH7gDuH95QQvnrEGL/view?usp=drivesdk)>>> [**`4.0 In Lucena`**         ](https://drive.google.com/file/d/1ZoXYDZEvcIoxmUjMO54jHevGDVQyfcUd/view?usp=drivesdk)>>> [**`5.0 Nights at the Perez Park Lucena City`**   ](https://drive.google.com/file/d/1BbeUyAXam8GD8is-7Sb5b2fkwDgURI0N/view?usp=drivesdk)>>> [**`6.0 Diversion Road--Lucena City`**](https://drive.google.com/file/d/17-0DyInNjQP1ORGUQ4Vo8ntBJCHF3TYk/view?usp=drivesdk) >>>
 
 # `NEWS **** online ****`
 1.0 [**Freelancer3164** | **CNN **](https://cnn.com/)
