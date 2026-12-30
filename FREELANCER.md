@@ -51,6 +51,7 @@
 
 4. [**Freelancer3164** | `Tungkol sa Story ng `**Musika**`](https://en.wikipedia.org/wiki/Musical_theatre)
 
+[**Freelancer3164** | Tungkol sa News](https://en.wikipedia.org/wiki/News)
 5. [**Freelancer3164** | Welcome-Greeting](https://designediting.my.canva.site)
 
 6. [**Freelancer3164** | **`NEWS`**](https://www.foxnews.com/)
