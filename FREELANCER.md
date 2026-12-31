@@ -14,7 +14,10 @@
 
 > [**`Christmas Tree Lighting`** ](https://github.com/user-attachments/assets/55e60cff-8469-44f9-8db7-c06e86b81dbe) **Lucban, Quezon**  
 
-> [**`RIZAL MONUMENT`**  ](https://github.com/user-attachments/assets/c0f55ba1-f336-41cc-99a6-f79d7eb015c7) **Lucban, Quezon**  >>>
+> [**`RIZAL MONUMENT`**  ](https://github.com/user-attachments/assets/c0f55ba1-f336-41cc-99a6-f79d7eb015c7) **Lucban, Quezon**
+
+>[**`New Year`s Day`** ](https://drive.google.com/file/d/1H7Gm2bZXq7XrKSLzDNDpGRJSUdgUKQOv/view?usp=drivesdk) **Lucban, Quezon**
+
 
 ---
 1.0 [`View from Bypass Road` *6:24pm `May 11,2026`* ](https://github.com/user-attachments/assets/0a224f57-5be3-4c57-8d96-66990422ade8) >>>
