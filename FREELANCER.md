@@ -1,6 +1,6 @@
 # `About Photos 👇:`
 
-[`**Christmas Tree**`<"*Christmas Tree*" ](https://github.com/user-attachments/assets/335c274a-6d5d-4499-8b5f-25deaf61a85e)" />>>[`**Christmas Tree**`](https://github.com/user-attachments/assets/e88c0f98-2c3b-44ae-ba8c-090014ca7e0c)>>>[`**St. Ferdinand Cathedral**`](https://github.com/user-attachments/assets/e913c1c8-7c9a-4717-a3a5-18ba9002b18b) in Lucena City  >>>[`**Lights**` ](https://github.com/user-attachments/assets/899896fb-990d-429f-a660-bbb6a70c0e5f) at **Perez Park Lucena City** />>>[`**ON CHRISTMAS DAY**`"*Christmas Day*" ](https://github.com/user-attachments/assets/7124334f-6efe-438f-9b5c-d75e386b21e0)" />>>
+[`**Christmas Tree**` ](https://github.com/user-attachments/assets/335c274a-6d5d-4499-8b5f-25deaf61a85e) Christmas Tree in Lucena City  />>>[`**Christmas Tree**`](https://github.com/user-attachments/assets/e88c0f98-2c3b-44ae-ba8c-090014ca7e0c) >>>[`**St. Ferdinand Cathedral**`](https://github.com/user-attachments/assets/e913c1c8-7c9a-4717-a3a5-18ba9002b18b) in Lucena City  >>>[`**Lights**` ](https://github.com/user-attachments/assets/899896fb-990d-429f-a660-bbb6a70c0e5f) at **Perez Park Lucena City** / >>>[`**ON CHRISTMAS DAY**` ](https://github.com/user-attachments/assets/7124334f-6efe-438f-9b5c-d75e386b21e0)" />>>
 [*Christmas Tree Lighting* ](https://github.com/user-attachments/assets/55e60cff-8469-44f9-8db7-c06e86b81dbe) **Lucban, Quezon**" />>>[`**RIZAL MONUMENT**`  ](https://github.com/user-attachments/assets/c0f55ba1-f336-41cc-99a6-f79d7eb015c7). **Lucban, Quezon**  />>>
 
 ---
