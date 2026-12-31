@@ -18,6 +18,7 @@
 
 >[**`New Year`s Day`** ](https://drive.google.com/file/d/1H7Gm2bZXq7XrKSLzDNDpGRJSUdgUKQOv/view?usp=drivesdk) **Lucban, Quezon**
 
+>[**`Fireworks`**](https://drive.google.com/file/d/1cTpMlHGvVu-kYbuZAT6IGIt1I7jvYAEJ/view?usp=drivesdk) **New Year's Day** Lucban,Quezon
 
 ---
 1.0 [`View from Bypass Road` *6:24pm `May 11,2026`* ](https://github.com/user-attachments/assets/0a224f57-5be3-4c57-8d96-66990422ade8) >>>
